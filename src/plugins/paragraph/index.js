@@ -37,7 +37,7 @@ function projectText(element, html) {
  * Create the reusable immutable Paragraph v2 definition.
  *
  * @param {ParagraphV2Config} [config]
- * @returns {import('../../plugin-kit/types').BlockPluginDefinition<{ text: string }>}
+ * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<{ text: string }>}
  */
 export function createParagraphPlugin(config = {}) {
   if (!config || typeof config !== 'object' || Array.isArray(config)) {
@@ -113,8 +113,8 @@ export function createParagraphPlugin(config = {}) {
     capabilities,
 
     /**
-     * @param {import('../../plugin-kit/types').BlockPluginRuntimeContext} runtimeContext
-     * @returns {import('../../plugin-kit/types').BlockPluginRuntime<{ text: string }>}
+     * @param {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginRuntimeContext} runtimeContext
+     * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginRuntime<{ text: string }>}
      */
     setup(runtimeContext) {
       let destroyed = false
